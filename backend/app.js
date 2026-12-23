@@ -49,6 +49,7 @@ app.use(cors({
     'http://localhost:5005',
     'http://10.0.0.35:5005',
     'https://nexabot-ai-assistant-seven.vercel.app',
+    'https://veloxa-ai.vercel.app'
   ],
   credentials: true,
 }));
