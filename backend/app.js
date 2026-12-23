@@ -47,7 +47,7 @@ app.use('/api/chat', cors({ origin: '*' }), router);
 app.use(cors({
   origin: [
     'http://localhost:5005',
-    'http://192.168.43.37:5005',
+    'http://10.0.0.35:5005',
     'https://nexabot-ai-assistant-seven.vercel.app',
   ],
   credentials: true,
